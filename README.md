@@ -5,6 +5,8 @@
 
 A basic React application built with Vite.
 
+hola amigo
+
 ## Getting Started
 
 ### Prerequisites
